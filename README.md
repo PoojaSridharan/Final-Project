@@ -1,4 +1,4 @@
-# Improving the Performance of ClimateGPT - Team C
+# Improving the Performance of ClimateGPT
 
 ## Project Overview
 
